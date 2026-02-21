@@ -1,0 +1,22 @@
+.star-rating {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.star {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.star--full {
+  color: #fbbf24;
+}
+
+.star--half {
+  color: #fbbf24;
+  opacity: 0.6;
+}
+
+.star--empty {
+  color: #3a3a4a;
+}

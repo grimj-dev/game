@@ -1,0 +1,92 @@
+.filter-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.filter-bar__search {
+  position: relative;
+  max-width: 400px;
+}
+
+.filter-bar__search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+.filter-bar__input {
+  width: 100%;
+  padding: 12px 16px 12px 42px;
+  background: var(--bg-card);
+  border: 1px solid rgba(136, 136, 160, 0.2);
+  border-radius: var(--card-radius);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  transition: border-color var(--transition-fast);
+}
+
+.filter-bar__input::placeholder {
+  color: var(--text-secondary);
+}
+
+.filter-bar__input:focus {
+  border-color: var(--accent);
+}
+
+.filter-bar__group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-bar__label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  min-width: 40px;
+}
+
+.filter-bar__tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-bar__tab {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  border: 1px solid transparent;
+  transition: all var(--transition-fast);
+}
+
+.filter-bar__tab:hover {
+  background: var(--bg-card-hover);
+  color: var(--text-primary);
+}
+
+.filter-bar__tab--active {
+  background: var(--accent);
+  color: var(--text-highlight);
+  border-color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .filter-bar__group {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filter-bar__search {
+    max-width: 100%;
+  }
+}

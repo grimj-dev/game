@@ -1,0 +1,33 @@
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.badge--genre {
+  background: rgba(124, 58, 237, 0.2);
+  color: var(--accent-light);
+  border: 1px solid rgba(124, 58, 237, 0.3);
+}
+
+.badge--ps {
+  background: rgba(0, 111, 205, 0.2);
+  color: #4da6ff;
+  border: 1px solid rgba(0, 111, 205, 0.3);
+}
+
+.badge--switch {
+  background: rgba(230, 0, 18, 0.2);
+  color: #ff6b6b;
+  border: 1px solid rgba(230, 0, 18, 0.3);
+}
+
+.badge--xbox {
+  background: rgba(16, 124, 16, 0.2);
+  color: #5cd65c;
+  border: 1px solid rgba(16, 124, 16, 0.3);
+}
